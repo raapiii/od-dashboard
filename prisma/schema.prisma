@@ -1,0 +1,242 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model DashboardConfig {
+  key       String   @id @db.VarChar(64)
+  valueJson String   @db.Text
+  updatedAt DateTime @updatedAt
+
+  @@map("dashboard_configs")
+}
+
+model ShadowingRole {
+  id          Int     @id @default(autoincrement())
+  sortOrder   Int
+  report      String  @db.VarChar(64)
+  division    String  @db.VarChar(64)
+  department  String  @db.VarChar(64)
+  role        String  @db.VarChar(255)
+  status      String  @db.VarChar(64)
+  beforeHours Float?
+  afterHours  Float?
+  jdYes       String  @db.VarChar(64)
+  jdNo        String  @db.VarChar(64)
+  juknisYes   String  @db.VarChar(64)
+  juknisNo    String  @db.VarChar(128)
+  fileKey     String? @db.VarChar(32)
+
+  workloadFile WorkloadFile? @relation(fields: [fileKey], references: [fileKey], onDelete: SetNull)
+
+  @@index([report])
+  @@index([division])
+  @@index([department])
+  @@map("shadowing_roles")
+}
+
+model WorkloadFile {
+  fileKey    String  @id @db.VarChar(32)
+  fileName   String  @db.VarChar(255)
+  sheetName  String  @db.VarChar(255)
+  personName String  @db.VarChar(255)
+  jobTitle   String  @db.VarChar(255)
+  note       String? @db.Text
+  rowsJson   String  @db.Text
+
+  roles ShadowingRole[]
+
+  @@map("workload_files")
+}
+
+model JdJuknisRecord {
+  id         String  @id @db.VarChar(32)
+  type       String  @db.VarChar(16)
+  rep        String  @db.VarChar(32)
+  division   String  @default("") @db.VarChar(64)
+  department String  @db.VarChar(128)
+  role       String  @db.VarChar(255)
+  itemNo     Int?
+  itemOf     Int?
+  finding    String  @db.Text
+  isAdded    Boolean @default(false)
+  sortOrder  Int     @default(0)
+
+  // Tracking fields
+  proc  String? @db.Text
+  avail String  @default("") @db.VarChar(64)
+  fu    String  @default("") @db.VarChar(32)
+  pic   String  @default("") @db.VarChar(255)
+  q1    String  @default("") @db.VarChar(32)
+  q2    String  @default("") @db.VarChar(32)
+  q3    String  @default("") @db.VarChar(32)
+  act   String  @default("") @db.VarChar(128)
+  tgt   String  @default("") @db.VarChar(32)
+  notes String? @db.Text
+  link  String? @db.Text
+  st    String  @default("") @db.VarChar(64)
+  ver   String  @default("") @db.VarChar(64)
+  vcomm String? @db.Text
+  vdate String  @default("") @db.VarChar(32)
+  upd   String  @default("") @db.VarChar(64)
+
+  history JdJuknisHistory[]
+
+  @@index([type])
+  @@index([department])
+  @@index([st])
+  @@map("jd_juknis_records")
+}
+
+model JdJuknisHistory {
+  id        Int     @id @default(autoincrement())
+  recordId  String  @db.VarChar(32)
+  timestamp String  @db.VarChar(64)
+  field     String  @db.VarChar(128)
+  oldValue  String? @db.Text
+  newValue  String? @db.Text
+  note      String? @db.Text
+
+  record JdJuknisRecord @relation(fields: [recordId], references: [id], onDelete: Cascade)
+
+  @@index([recordId])
+  @@map("jd_juknis_histories")
+}
+
+model ImprovementProposal {
+  id                   String @id @db.VarChar(32)
+  indexNo              Int    @unique
+  division             String @db.VarChar(64)
+  department           String @db.VarChar(128)
+  workProcess          String @db.VarChar(255)
+  improvementType      String @db.VarChar(255)
+  detail               String @db.Text
+  benefits             String @db.Text
+  vendorRecommendation String @db.Text
+  summary              String @db.Text
+
+  // User Decision
+  decision          String  @default("") @db.VarChar(64)
+  decBy             String  @default("") @db.VarChar(255)
+  decAt             String  @default("") @db.VarChar(64)
+  notApprovedReason String  @default("") @db.VarChar(128)
+  notApprovedOther  String? @db.Text
+  reviewNotes       String? @db.Text
+
+  // Implementation Progress
+  pic                String  @default("") @db.VarChar(255)
+  targetDate         String  @default("") @db.VarChar(32)
+  implementationPlan String? @db.Text
+  additionalReq      String? @db.Text
+  status             String  @default("") @db.VarChar(64)
+  progressPct        Int     @default(0)
+  actualDate         String  @default("") @db.VarChar(32)
+  holdReason         String? @db.Text
+  restartDate        String  @default("") @db.VarChar(32)
+  latestUpdate       String? @db.Text
+  challenges         String? @db.Text
+  nextAction         String? @db.Text
+  notes              String? @db.Text
+
+  // OD Review & Request
+  odStatus      String  @default("") @db.VarChar(64)
+  odExplanation String? @db.Text
+  odNextAction  String? @db.Text
+  odComment     String? @db.Text
+  odBy          String  @default("") @db.VarChar(255)
+  odAt          String  @default("") @db.VarChar(64)
+  odReqText     String? @db.Text
+  odReqBy       String  @default("") @db.VarChar(255)
+  odReqAt       String  @default("") @db.VarChar(64)
+
+  // Results & Benefits
+  resPrev      String? @db.Text
+  resImpl      String? @db.Text
+  resImpact    String? @db.Text
+  resTime      String  @default("") @db.VarChar(255)
+  resCost      String  @default("") @db.VarChar(255)
+  resAcc       String  @default("") @db.VarChar(255)
+  resDocs      String? @db.Text
+  resBy        String  @default("") @db.VarChar(255)
+  resAt        String  @default("") @db.VarChar(64)
+  resValStatus String  @default("") @db.VarChar(64)
+  resValNote   String? @db.Text
+  resValBy     String  @default("") @db.VarChar(255)
+  resValAt     String  @default("") @db.VarChar(64)
+
+  upd String @default("") @db.VarChar(64)
+
+  history               ImprovementHistory[]
+  classification        ImprovementClassification?
+  classificationHistory ClassificationHistory[]
+
+  @@index([division])
+  @@index([department])
+  @@map("improvement_proposals")
+}
+
+model ImprovementHistory {
+  id         Int     @id @default(autoincrement())
+  proposalId String  @db.VarChar(32)
+  timestamp  String  @db.VarChar(64)
+  byName     String  @default("") @db.VarChar(255)
+  role       String  @default("") @db.VarChar(64)
+  dept       String  @default("") @db.VarChar(128)
+  kind       String  @db.VarChar(64)
+  prevStatus String? @db.VarChar(64)
+  nextStatus String? @db.VarChar(64)
+  prevPct    Int?
+  nextPct    Int?
+  latest     String? @db.Text
+  chal       String? @db.Text
+  nextAction String? @db.Text
+  notes      String? @db.Text
+  text       String? @db.Text
+
+  proposal ImprovementProposal @relation(fields: [proposalId], references: [id], onDelete: Cascade)
+
+  @@index([proposalId])
+  @@map("improvement_histories")
+}
+
+model ImprovementClassification {
+  proposalId    String  @id @db.VarChar(32)
+  sysCatsJson   String  @db.Text
+  sysType       String  @default("") @db.VarChar(128)
+  sysNeeds      Boolean @default(false)
+  sysWhy        String  @db.Text
+  sysAt         String  @db.VarChar(64)
+  sysEngine     String  @db.VarChar(32)
+  status        String  @db.VarChar(32)
+  finalCatsJson String? @db.Text
+  finalType     String? @db.VarChar(128)
+  finalNote     String? @db.Text
+  confirmedBy   String? @db.VarChar(255)
+  confirmedAt   String? @db.VarChar(64)
+
+  proposal ImprovementProposal @relation(fields: [proposalId], references: [id], onDelete: Cascade)
+
+  @@map("improvement_classifications")
+}
+
+model ClassificationHistory {
+  id         Int     @id @default(autoincrement())
+  proposalId String  @db.VarChar(32)
+  timestamp  String  @db.VarChar(64)
+  byName     String  @db.VarChar(255)
+  role       String  @db.VarChar(64)
+  action     String  @db.VarChar(128)
+  sysJson    String  @db.Text
+  prevJson   String? @db.Text
+  nextJson   String? @db.Text
+  reason     String? @db.Text
+
+  proposal ImprovementProposal @relation(fields: [proposalId], references: [id], onDelete: Cascade)
+
+  @@index([proposalId])
+  @@map("classification_histories")
+}

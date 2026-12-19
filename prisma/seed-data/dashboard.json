@@ -1,0 +1,599 @@
+{
+  "shadow": {
+    "total": 34,
+    "completed": 31,
+    "progress": 3,
+    "ho": 18,
+    "store": 15
+  },
+  "ho": [
+    {
+      "report": "Head Office",
+      "division": "HRGA",
+      "department": "Legal",
+      "role": "Legal & Employee Relation Dept. Head",
+      "status": "DONE",
+      "before": 467,
+      "after": 265.2,
+      "jd_yes": "7",
+      "jd_no": "-",
+      "juknis_yes": "10",
+      "juknis_no": "7",
+      "fk": "h0"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "VM",
+      "role": "VM Asst. Manager",
+      "status": "DONE",
+      "before": 204.3,
+      "after": 166.7,
+      "jd_yes": "9",
+      "jd_no": "7",
+      "juknis_yes": "12",
+      "juknis_no": "27",
+      "fk": "h1"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "VM",
+      "role": "VM Spv",
+      "status": "DONE",
+      "before": 282.9,
+      "after": 190.9,
+      "jd_yes": "10",
+      "jd_no": "5",
+      "juknis_yes": "-",
+      "juknis_no": "-",
+      "fk": "h2"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "VM",
+      "role": "VM Intern #1",
+      "status": "DONE",
+      "before": 54.2,
+      "after": 54.2,
+      "jd_yes": "-",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": "-",
+      "fk": "h3"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "VM",
+      "role": "VM Intern #2",
+      "status": "DONE",
+      "before": 54.2,
+      "after": 54.2,
+      "jd_yes": "-",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": "-",
+      "fk": "h4"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "VM",
+      "role": "VM Stylist Intern",
+      "status": "DONE",
+      "before": 158,
+      "after": 158,
+      "jd_yes": "-",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": "-",
+      "fk": "h5"
+    },
+    {
+      "report": "Head Office",
+      "division": "FAT",
+      "department": "FINANCE",
+      "role": "Finance Spv",
+      "status": "DONE",
+      "before": 183.3,
+      "after": 98.9,
+      "jd_yes": "11",
+      "jd_no": "3",
+      "juknis_yes": "5",
+      "juknis_no": "6",
+      "fk": "h6"
+    },
+    {
+      "report": "Head Office",
+      "division": "FAT",
+      "department": "FINANCE",
+      "role": "Finance Senior Officer",
+      "status": "DONE",
+      "before": 188,
+      "after": 101.1,
+      "jd_yes": "13",
+      "jd_no": "1",
+      "juknis_yes": "9",
+      "juknis_no": "10",
+      "fk": "h7"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MKT",
+      "role": "Marketing Communication Manager",
+      "status": "DONE",
+      "before": 182.8,
+      "after": 136.9,
+      "jd_yes": "9",
+      "jd_no": "4",
+      "juknis_yes": "-",
+      "juknis_no": "1",
+      "fk": "h8"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MKT",
+      "role": "Marketing Marketplace Spv",
+      "status": "DONE",
+      "before": 182.1,
+      "after": 170.1,
+      "jd_yes": "11",
+      "jd_no": "2",
+      "juknis_yes": "-",
+      "juknis_no": "-",
+      "fk": "h9"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MKT",
+      "role": "Marketing Communication Sr. Officer",
+      "status": "DONE",
+      "before": 116.6,
+      "after": 104.07,
+      "jd_yes": "6",
+      "jd_no": "3",
+      "juknis_yes": "-",
+      "juknis_no": "-",
+      "fk": "h10"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MKT",
+      "role": "Marketing Communication Sr. Officer",
+      "status": "DONE",
+      "before": 170.4,
+      "after": 163.9,
+      "jd_yes": "8",
+      "jd_no": "6",
+      "juknis_yes": "17",
+      "juknis_no": "14",
+      "fk": "h11"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MKT",
+      "role": "Marketing Communication Officer",
+      "status": "DONE",
+      "before": 151.7,
+      "after": 130.7,
+      "jd_yes": "10",
+      "jd_no": "3",
+      "juknis_yes": "25",
+      "juknis_no": "22",
+      "fk": "h12"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MKT",
+      "role": "Promotion & Graphic Design Officer",
+      "status": "DONE",
+      "before": 142.3,
+      "after": 138.4,
+      "jd_yes": "7",
+      "jd_no": "5",
+      "juknis_yes": "22",
+      "juknis_no": "20",
+      "fk": "h13"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MD",
+      "role": "Merchandiser Officer",
+      "status": "DONE",
+      "before": 173.8,
+      "after": 161.8,
+      "jd_yes": "10",
+      "jd_no": "2",
+      "juknis_yes": "-",
+      "juknis_no": "-",
+      "fk": "h14"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MD",
+      "role": "Merchandiser Officer",
+      "status": "DONE",
+      "before": 172.1,
+      "after": 120.5,
+      "jd_yes": "8",
+      "jd_no": "4",
+      "juknis_yes": "12",
+      "juknis_no": "29",
+      "fk": "h15"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MD",
+      "role": "Merchandiser Officer",
+      "status": "DONE",
+      "before": 176.3,
+      "after": 124.8,
+      "jd_yes": "8",
+      "jd_no": "4",
+      "juknis_yes": "19",
+      "juknis_no": "20",
+      "fk": "h16"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "MD",
+      "role": "Merchandiser Sr. Analyst",
+      "status": "DONE",
+      "before": 169.25,
+      "after": 142.25,
+      "jd_yes": "11",
+      "jd_no": "1",
+      "juknis_yes": "-",
+      "juknis_no": "-",
+      "fk": "h17"
+    },
+    {
+      "report": "Head Office",
+      "division": "POMELO",
+      "department": "OPS",
+      "role": "Retail Area Manager",
+      "status": "DONE",
+      "before": 220.4,
+      "after": 190.5,
+      "jd_yes": "14",
+      "jd_no": "3",
+      "juknis_yes": "15",
+      "juknis_no": "31",
+      "fk": "h18"
+    }
+  ],
+  "ops": [
+    {
+      "report": "Store Operations",
+      "division": "PDR",
+      "department": "Store",
+      "role": "Incharge PDR Senayan City",
+      "status": "DONE",
+      "before": 190.8,
+      "after": 166,
+      "jd_yes": "13",
+      "jd_no": "3",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s0"
+    },
+    {
+      "report": "Store Operations",
+      "division": "PDR",
+      "department": "Store",
+      "role": "SSA PDR Senayan City",
+      "status": "DONE",
+      "before": 222.1,
+      "after": 203.5,
+      "jd_yes": "18",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s1"
+    },
+    {
+      "report": "Store Operations",
+      "division": "PDR",
+      "department": "Store",
+      "role": "SA PDR Senayan City",
+      "status": "DONE",
+      "before": 185.3,
+      "after": 178,
+      "jd_yes": "11",
+      "jd_no": "2",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s2"
+    },
+    {
+      "report": "Store Operations",
+      "division": "POMELO",
+      "department": "Store",
+      "role": "Incharge Pomelo Kokas",
+      "status": "DONE",
+      "before": 207.3,
+      "after": 173.6,
+      "jd_yes": "13",
+      "jd_no": "3",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s3"
+    },
+    {
+      "report": "Store Operations",
+      "division": "POMELO",
+      "department": "Store",
+      "role": "SSA Pomelo Kokas",
+      "status": "DONE",
+      "before": 210.7,
+      "after": 179.3,
+      "jd_yes": "18",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s4"
+    },
+    {
+      "report": "Store Operations",
+      "division": "POMELO",
+      "department": "Store",
+      "role": "SA Pomelo Kokas",
+      "status": "DONE",
+      "before": 168.7,
+      "after": 168.7,
+      "jd_yes": "11",
+      "jd_no": "2",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s5"
+    },
+    {
+      "report": "Store Operations",
+      "division": "EA7",
+      "department": "Store",
+      "role": "Incharge EA7 GI",
+      "status": "DONE",
+      "before": 219.7,
+      "after": 207.3,
+      "jd_yes": "13",
+      "jd_no": "3",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s6"
+    },
+    {
+      "report": "Store Operations",
+      "division": "EA7",
+      "department": "Store",
+      "role": "SSA EA7 GI",
+      "status": "DONE",
+      "before": 215.8,
+      "after": 206.5,
+      "jd_yes": "18",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s7"
+    },
+    {
+      "report": "Store Operations",
+      "division": "EA7",
+      "department": "Store",
+      "role": "SA EA7 GI",
+      "status": "DONE",
+      "before": 219.7,
+      "after": 219.7,
+      "jd_yes": "11",
+      "jd_no": "2",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s8"
+    },
+    {
+      "report": "Store Operations",
+      "division": "AX",
+      "department": "Store",
+      "role": "Incharge AX JPO",
+      "status": "DONE",
+      "before": 219.7,
+      "after": 207.3,
+      "jd_yes": "13",
+      "jd_no": "3",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s6"
+    },
+    {
+      "report": "Store Operations",
+      "division": "AX",
+      "department": "Store",
+      "role": "SSA AX JPO",
+      "status": "DONE",
+      "before": 215.8,
+      "after": 206.5,
+      "jd_yes": "18",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s7"
+    },
+    {
+      "report": "Store Operations",
+      "division": "AX",
+      "department": "Store",
+      "role": "SA AX JPO",
+      "status": "DONE",
+      "before": 219.7,
+      "after": 219.7,
+      "jd_yes": "11",
+      "jd_no": "2",
+      "juknis_yes": "-",
+      "juknis_no": "Tidak memiliki Juknis",
+      "fk": "s8"
+    },
+    {
+      "report": "Store Operations",
+      "division": "CK",
+      "department": "Store",
+      "role": "Incharge CK",
+      "status": "ON PROGRESS",
+      "before": null,
+      "after": null,
+      "jd_yes": "-",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": ""
+    },
+    {
+      "report": "Store Operations",
+      "division": "CK",
+      "department": "Store",
+      "role": "SSA CK",
+      "status": "ON PROGRESS",
+      "before": null,
+      "after": null,
+      "jd_yes": "-",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": ""
+    },
+    {
+      "report": "Store Operations",
+      "division": "CK",
+      "department": "Store",
+      "role": "SA CK",
+      "status": "ON PROGRESS",
+      "before": null,
+      "after": null,
+      "jd_yes": "-",
+      "jd_no": "-",
+      "juknis_yes": "-",
+      "juknis_no": ""
+    }
+  ],
+  "improvements": {
+    "total": 327,
+    "process": 67,
+    "jdjuknis": 260,
+    "divisions": {
+      "POMELO": 52,
+      "STORE": 8,
+      "FAT": 5,
+      "HRGA": 2
+    },
+    "departments": {
+      "VM": 22,
+      "FINANCE": 5,
+      "MKT": 15,
+      "RAM": 4,
+      "Marketing": 8,
+      "MD": 3,
+      "Store": 8,
+      "Legal": 2
+    },
+    "benefits": {
+      "Reduce Working Time": 64,
+      "Security Fraud Mitigation": 10,
+      "Bank Data Base": 43,
+      "Increase Accuracy": 60,
+      "Dashboard (Analytical & Control)": 45,
+      "Standaritation": 60
+    },
+    "jd": {
+      "Legal": [
+        7,
+        0
+      ],
+      "Finance": [
+        24,
+        4
+      ],
+      "VM": [
+        19,
+        12
+      ],
+      "Marketing": [
+        51,
+        23
+      ],
+      "MD": [
+        37,
+        11
+      ],
+      "Retail Ops": [
+        14,
+        3
+      ],
+      "Store": [
+        168,
+        20
+      ]
+    },
+    "juknis": {
+      "Legal": [
+        10,
+        7
+      ],
+      "Finance": [
+        14,
+        16
+      ],
+      "VM": [
+        12,
+        27
+      ],
+      "Marketing": [
+        64,
+        57
+      ],
+      "MD": [
+        31,
+        49
+      ],
+      "Retail Ops": [
+        15,
+        31
+      ]
+    },
+    "jd_summary": {
+      "JD (Tidak Tercermin)": 73
+    },
+    "juknis_summary": {
+      "JUKNIS (Tidak Tercermin / Belum memiliki Juknis)": 187
+    },
+    "process_benefit_total": 282
+  },
+  "kpi2027": {
+    "population": 252,
+    "done2026": 18,
+    "remaining": 234,
+    "optionA": {
+      "perPerson": 50,
+      "team": 100,
+      "monthly": 4.2,
+      "coverage": 42.7,
+      "remaining": 134,
+      "timeline": "2Y 4M"
+    },
+    "optionB": {
+      "perPerson": 60,
+      "team": 120,
+      "monthly": 5,
+      "coverage": 51.3,
+      "remaining": 114,
+      "timeline": "1Y 11M"
+    }
+  }
+}

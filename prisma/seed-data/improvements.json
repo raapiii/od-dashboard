@@ -1,0 +1,685 @@
+{
+  "h": [
+    "Divisi",
+    "Departemen",
+    "Proses Kerja",
+    "Jenis Improvement",
+    "Detail Improvement",
+    "Manfaat",
+    "Rekomendasi Vendor/Sistem"
+  ],
+  "r": [
+    [
+      "HRGA",
+      "Legal",
+      "Contract Management",
+      "Sistemisasi - Dashboard",
+      "Membuat Dashboard Contract Management untuk memantau seluruh proses kontrak secara real-time, dengan fitur:\n- Monitoring Status Kontrak\nMemantau proses kontrak mulai dari pembuatan draft, review, negosiasi, persetujuan, penandatanganan, hingga masa berlaku berakhir.\n- Outstanding Contract Tracker\nMemantau kontrak yang masih dalam proses atau belum selesai.\n- Approval Progress Monitoring\nMemantau progres persetujuan kontrak hingga selesai.\n- Database Vendor & Analisis Kontrak\nMenyimpan database kontrak vendor/partner serta menampilkan analisis nilai kontrak dan kategori bisnis.",
+      "Mempercepat monitoring pekerjaan\nMengurangi missed renewal/expired contract\nMempermudah reporting management\nMengurangi bottleneck approval",
+      "• Mekari Sign\n• Privy\n• VIDA\n• Mekari Officeless\n• Icertis CLM\n• Ironclad"
+    ],
+    [
+      "HRGA",
+      "Legal",
+      "Melakukan Pengkinian data reklame",
+      "Sistemisasi - Dashboard",
+      "Membuat Dashboard Monitoring Reklame untuk memantau proses perizinan dan pembayaran pajak reklame secara real-time, dengan fitur:\n- Monitoring Pengajuan Reklame\nMemantau status pengajuan izin, proses dokumen, persetujuan, masa berlaku, dan perpanjangan reklame.\n- Reminder Otomatis\nMemberikan pengingat masa berlaku izin, pembayaran pajak, perpanjangan izin, dan kelengkapan dokumen.\n- Digital Checklist Dokumen\nMenyediakan checklist persyaratan dokumen berdasarkan jenis reklame dan kota.\n- Database Tarif Reklame\nMenyediakan database tarif dan menghitung estimasi biaya reklame berdasarkan ukuran, lokasi, jenis, durasi, zona, dan regulasi daerah.",
+      "- Mengurangi proses cek manual satu per satu\n- Mengurangi missed renewal\n- Mempermudah follow up ke store/Fitout/Busdev\n- Mengurangi keterlambatan perpanjangan/denda\n- Mengurangi follow up manual",
+      "• Mekari Officeless\n• HashMicro (custom workflow / ERP)\n• ServiceNow (local enterprise sales/support)\n• Appian"
+    ],
+    [
+      "POMELO",
+      "Marketing",
+      "Daily / Weekly Marketing Performance Monitoring",
+      "System – Marketing Performance Dashboard",
+      "Mengintegrasikan data Sales, Ads, Social Media, Live Performance dan KPI Marketing dalam satu dashboard untuk monitoring Actual vs Target.",
+      "Mengurangi manual checking & data compilation; performance dapat dipantau dalam satu view.",
+      "• NoLimit Dashboard\n• AnyMind (AnyTag / analytics)\n• Power BI\n• Funnel.io\n• Improvado"
+    ],
+    [
+      "POMELO",
+      "Marketing",
+      "KOL Management & Monitoring",
+      "System – KOL Management Module",
+      "Centralized database untuk KOL selection, proposal, brief, timeline, content, posting dan performance.",
+      "Mengurangi tracking & follow-up manual serta memudahkan monitoring KOL dari awal hingga evaluasi.",
+      "• AnyMind (AnyTag)\n• Partipost\n• SociaBuzz\n• KOL.ID\n• CreatorIQ"
+    ],
+    [
+      "POMELO",
+      "Marketing",
+      "Social Media Content / Task Management",
+      "System – Digital Task & Approval Workflow",
+      "Manager dapat create task → assign staff & deadline → staff upload → review → revision → approval → completed.",
+      "Progress staff, deadline, file, revision dan approval terdokumentasi dalam satu workflow.",
+      "• Mekari Officeless\n• Mekari Qontak\n• Barantum\n• Adobe Workfront"
+    ],
+    [
+      "POMELO",
+      "Marketing",
+      "Campaign Monitoring",
+      "System – Dashboard",
+      "Campaign dari KCG Proposal & Promo Requisition dimirrored ke dashboard untuk melihat campaign status, voucher usage dan Actual vs Target.",
+      "Tidak perlu checking KCG satu per satu; campaign performance dapat dimonitor end-to-end.",
+      "• AnyMind (AnyTag)\n• NoLimit\n• Mekari Officeless\n• Sprinklr"
+    ],
+    [
+      "POMELO",
+      "Marketing",
+      "E-commerce Performance Monitoring",
+      "System – Dashboard",
+      "Data Sales, Order & Qty Sold dari platform e-commerce di-upload ke dashboard dan dibandingkan dengan data KCG.",
+      "Mempermudah monitoring performance dan identifikasi discrepancy E-commerce vs KCG.",
+      "• Jubelio\n• Ginee\n• Sirclo\n• BigSeller\n• ChannelEngine"
+    ],
+    [
+      "POMELO",
+      "Marketing",
+      "Marketing Timeline & Staff Progress",
+      "System – Integrated Marketing Calendar",
+      "Calendar otomatis mirroring Campaign, KOL, Staff Task, E-commerce dan Reporting, lengkap dengan PIC, deadline, status & progress.",
+      "Satu view untuk monitoring timeline, progress staff, overdue task dan schedule conflict.",
+      "• Mekari Officeless\n• Jubelio (task terkait operasional & order)\n• Asana\n• Wrike"
+    ],
+    [
+      "POMELO",
+      "Marketing",
+      "Weekly / Monthly Management Reporting",
+      "System – Automated Management Reporting",
+      "Data Marketing dikonsolidasikan otomatis dari dashboard untuk membantu pembuatan weekly & monthly report.",
+      "Mengurangi data gathering, compilation & formatting sehingga lebih fokus pada analysis & insight.",
+      "• NoLimit Dashboard\n• Power BI\n• Tableau\n• Domo"
+    ],
+    [
+      "POMELO",
+      "Marketing",
+      "Marketing Planning & Analysis",
+      "Dashboard",
+      "Historical performance, campaign result, KOL performance & e-commerce data tersedia sebagai basis planning Ads, Live, Campaign & Brand Collaboration.",
+      "Mempercepat preparation & analysis tanpa menghilangkan strategic decision making.",
+      "• NoLimit\n• AnyMind\n• Power BI\n• ChatGPT Enterprise"
+    ],
+    [
+      "STORE OPERATION",
+      "Store",
+      "Request Article",
+      "Request Article Dashboard",
+      "Review efektivitas Request Article sebelum implementasi dashboard monitoring.",
+      "• Transparansi status request secara real-time\n• Mengurangi follow up manual Store – MD\n• Mempercepat penyelesaian request\n• Mendukung ketersediaan produk di store",
+      "• Mekari Officeless\n• HashMicro Inventory / Procurement\n• Jubelio\n• Prieds Smart Retail"
+    ],
+    [
+      "STORE OPERATION",
+      "Store",
+      "Leaderbook share point & Monitoring Sales & Target Achievement",
+      "Operational Performance Dashboard",
+      "Review efektivitas Leaderbooks share point agar menjadi alat monitoring operasional dan tindak lanjut yang terukur.",
+      "• Mengurangi aktivitas administratif\n• Monitoring operasional lebih efektif\n",
+      "• Mekari Officeless\n• HashMicro ERP\n• Jubelio\n• YOOBIC"
+    ],
+    [
+      "POMELO",
+      "Store",
+      "Replenishment",
+      "Dashboard Replenish",
+      "Digitalisasai replanish dengan mobile dengan barcode scanning dan auto task assignment untuk menggantikan proses checklist manual",
+      "• Mempercepat proses replenish\n• Meningkatkan akurasi dan produktivitas\n• Memudahkan monitoring real-time\n• Mengurangi risiko out of stock dan potensi lost sales melalui digitalisasi proses replenishment.",
+      "• HashMicro Inventory\n• Jubelio\n• Prieds WMS\n• RELEX Solutions\n• Blue Yonder"
+    ],
+    [
+      "STORE OPERATION",
+      "Store",
+      "Monitoring Kehadiran, Kerapihan & Kesiapan Staff (Grooming)",
+      "Retail Pulse",
+      "Review efektivitas Grooming Checklist dan mengimplementasikan Retail Pulse",
+      "• Meningkatkan disiplin dan kepatuhan staff\n• Mengurangi checklist formalitas\n• Monitoring lebih akurat dan terdokumentasi\n• Memudahkan coaching & audit",
+      "• Mekari Talenta (kehadiran)\n• Mekari Officeless (checklist & workflow)\n• Barantum (monitoring aktivitas)\n• YOOBIC"
+    ],
+    [
+      "STORE OPERATION",
+      "Store",
+      "Report Try On Customer via Link Share Point",
+      "Dashboard Report Try On Customer",
+      "Review pemanfaatan Report Try On Customer sebagai dasar evaluasi performa sebelum implementasi dashboard.",
+      "• Data lebih valid dan terdokumentasi\n• Monitoring conversion lebih efektif\n• Mempermudah evaluasi performa store",
+      "• Mekari Qontak\n• Barantum\n• NoLimit Care / Engage\n• Qualtrics"
+    ],
+    [
+      "STORE OPERATION",
+      "Store",
+      "Pengiriman/Penerimaan Barang di Toko",
+      "RFID Automation",
+      "Mengotomatisasi proses penerimaan dan pengiriman barang menggunakan RFID.",
+      "• Mempercepat proses receiving & transfer\n• Meningkatkan akurasi inventory\n• Mengurangi human error",
+      "• Prieds DERAS RFID\n• TUDI (Zebra Registered Reseller)\n• iLogo Indonesia (Zebra partner)\n• Zebra RFID"
+    ],
+    [
+      "STORE OPERATION",
+      "Store",
+      "Stock Opname",
+      "RFID Automation",
+      "Mengotomatisasi proses stock opname menggunakan RFID.",
+      "• Waktu stock opname lebih singkat\n• Akurasi stok meningkat\n• Efisiensi operasional",
+      "• Prieds DERAS RFID\n• TUDI (Zebra Registered Reseller)\n• iLogo Indonesia (Zebra partner)\n• Zebra RFID"
+    ],
+    [
+      "POMELO",
+      "Store",
+      "Feedback Customer",
+      "Customer Feedback Dashboard (Rating, Complaint, Suggestion, NPS, Trend)",
+      "Mengoptimalkan proses customer feedback dengan mekanisme pengisian langsung oleh customer melalui QR Code atau link digital serta menyediakan dashboard monitoring dan tindak lanjut keluhan untuk meningkatkan validitas data dan kualitas layanan.",
+      "•Meningkatkan keakuratan dan objektivitas feedback pelanggan.\n•Mengurangi potensi input formalitas oleh staff.\n•Mempermudah analisis tren kepuasan dan keluhan pelanggan.\n•Memastikan setiap feedback memiliki status tindak lanjut yang jelas.\n•Menjadi dasar pengambilan keputusan untuk peningkatan kualitas pelayanan.",
+      "• NoLimit Care / Engage\n• Mekari Qontak\n• Barantum\n• Qualtrics\n• Medallia"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Planning",
+      "Sistemisasi – Automation & AI",
+      "Mengoptimalkan proses perencanaan melalui template terstandardisasi, database terintegrasi, dan bantuan AI untuk penyusunan launch pack.",
+      "Mempercepat proses perencanaan dan mengurangi pekerjaan manual serta revisi berulang.",
+      "• Style3D\n• CLO Virtual Fashion\n• Adobe Firefly\n• ChatGPT Enterprise"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Weekly Changeover",
+      "Sistemisasi – Digital Workflow",
+      "Mengintegrasikan display plan, pelaporan foto/video, revisi, approval, dan evaluasi melalui template serta workflow digital.",
+      "Mempercepat proses changeover dan meningkatkan efektivitas monitoring seluruh toko.",
+      "• Mekari Officeless\n• Prieds Smart Retail\n• YOOBIC\n• Zipline"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Feedback Customer",
+      "Standardisasi Proses",
+      "Menggunakan checklist store visit digital untuk pencatatan temuan, evaluasi display, dan tindak lanjut per toko.",
+      "Membuat kunjungan lebih terarah dan mengurangi waktu administrasi serta rekap hasil.",
+      "• Mekari Officeless\n• NoLimit\n• Barantum\n• YOOBIC"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Weekly Bulletin",
+      "Sistemisasi – Dashboard & Template",
+      "Mengoptimalkan penyusunan weekly bulletin menggunakan template terstandardisasi dan data performa produk sebagai referensi.",
+      "Mempercepat penyusunan rekomendasi display dan meningkatkan konsistensi keputusan visual merchandising.",
+      "• NoLimit Dashboard\n• Power BI\n• Tableau\n• Domo"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Review & Checking",
+      "Standardisasi Proses & Digital Checklist",
+      "Menstandarkan proses review menggunakan checklist, guideline, dan referensi visual untuk validasi hasil kerja tim.",
+      "Mempercepat proses pemeriksaan, mengurangi revisi berulang, dan menjaga konsistensi output.",
+      "• Mekari Officeless\n• Prieds Smart Retail\n• YOOBIC\n• SafetyCulture"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Window Props",
+      "Standardisasi Proses",
+      "Menggunakan template moodboard serta checklist distribusi dan packing props untuk mendukung persiapan window display.",
+      "Mempercepat persiapan dan mengurangi risiko kesalahan distribusi props.",
+      "• Mekari Officeless\n• Airtable\n• Smartsheet\n• YOOBIC"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Mannequin Outfit & Store Flow",
+      "Standardisasi Template & Plotting",
+      "Process plotting color dan pemilihan produk RH distandardisasi menggunakan template terpusat. Plotting produk RH dilengkapi input foto faceout dalam satu alur kerja.",
+      "Mengurangi pekerjaan berulang, mempercepat plotting, dan mempermudah koordinasi antarstore.",
+      "• Style3D\n• CLO Virtual Fashion\n• Mekari Officeless (plotting workflow)\n• Airtable"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Store Visit (Offline)",
+      "Digital Checklist & Standardized Reporting",
+      "Menggunakan checklist kunjungan toko yang terstandardisasi dan template laporan digital agar hasil pengecekan dapat langsung dicatat dan dirangkum.",
+      "Mempercepat pengecekan toko, mengurangi waktu administrasi, dan meningkatkan konsistensi laporan.",
+      "• Prieds Smart Retail\n• Mekari Officeless\n• YOOBIC\n• SafetyCulture"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Meeting",
+      "Meeting Optimization",
+      "Menggabungkan agenda yang berkaitan, menetapkan agenda dan materi sebelum meeting, serta mendokumentasikan keputusan dan action plan secara terpusat.",
+      "Meningkatkan efektivitas meeting dan mengurangi potensi meeting berulang.",
+      "• Mekari Qontak (meeting follow-up via CRM/workflow)\n• Microsoft Teams\n• Fireflies.ai\n• Otter.ai"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Weekly Bulletin",
+      "Template Standardization & Reporting Automation",
+      "Menggunakan template Weekly Bulletin yang terstandardisasi, mengoptimalkan format revisi, dan menyusun template PPT competitor analysis serta color plotting per store.",
+      "Mempercepat penyusunan bulletin dan mengurangi pekerjaan manual dalam pengolahan informasi.",
+      "• NoLimit Dashboard\n• Power BI\n• Tableau\n• Domo"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Brief Romance Copy Elog",
+      "Standardized Briefing Template",
+      "Menggunakan template briefing yang mencakup foto, nama produk, kategori, USP, cutting, looks, dan tema koleksi untuk kebutuhan Marketing.",
+      "Mempercepat proses briefing, mengurangi revisi, dan meningkatkan kelengkapan informasi produk.",
+      "• Mekari Officeless\n• Canva Enterprise\n• Adobe Workfront\n• Bynder"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Store Changeover - Online",
+      "Digital Submission & Approval Workflow",
+      "Menggunakan format pengumpulan foto/video yang seragam, checklist kelengkapan, dan rekap feedback revisi dalam satu tracker.",
+      "Mempermudah monitoring seluruh store, mengurangi pengiriman berulang, dan mempercepat proses approval.",
+      "• Mekari Officeless\n• Prieds Smart Retail\n• YOOBIC\n• Adobe Workfront"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Best Seller Faceout",
+      "Standardized Reporting",
+      "Menstandarkan format pencatatan dan pelaporan best seller faceout agar informasi dapat diperbarui dengan proses yang lebih ringkas.",
+      "Mengurangi waktu rekap dan meningkatkan konsistensi data display produk.",
+      "• Jubelio (data produk & stok)\n• Prieds Smart Retail\n• YOOBIC\n• Power BI"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Walkthrough (PIC)",
+      "Checklist & Documentation Standardization",
+      "Menggunakan checklist persiapan, peminjaman/pengembalian produk, pengecekan hasil katalog, dan pengiriman laporan walkthrough.",
+      "Mempercepat persiapan dan pengecekan serta mengurangi risiko aktivitas terlewat.",
+      "• Prieds Smart Retail\n• Mekari Officeless\n• SafetyCulture\n• YOOBIC"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Elog",
+      "Template & Workflow Simplification",
+      "Menstandarkan proses approval, revisi, konversi Fliphtml, distribusi PDF, dan pelaporan statistik Elog menggunakan checklist alur kerja.",
+      "Mempercepat distribusi Elog dan mengurangi pekerjaan administrasi berulang.",
+      "• Mekari Officeless (approval & distribusi)\n• Flipsnack\n• Bynder\n• Aprimo"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Shipment Photo",
+      "Standardized Photo Submission",
+      "Menggunakan format standar pengumpulan dan pengarsipan foto shipment agar dokumentasi mudah diperiksa dan ditemukan.",
+      "Mempercepat dokumentasi dan mengurangi waktu pencarian foto.",
+      "• Mekari Officeless (submission & tracking)\n• Prieds Smart Retail\n• Bynder\n• Canto"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Display",
+      "Process Review",
+      "Meninjau alur kerja display untuk mengidentifikasi peluang penyederhanaan lebih lanjut.",
+      "Menjadi dasar identifikasi improvement lanjutan; belum terdapat saving pada estimasi saat ini.",
+      "• Mekari Officeless (workflow improvement)\n• Celonis\n• SAP Signavio"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "NA Price",
+      "Standardized Price Label Preparation",
+      "Menstandarkan template daftar harga dan proses pembagian label agar persiapan serta distribusi dapat dilakukan lebih ringkas.",
+      "Mengurangi pekerjaan manual dan mempercepat persiapan label harga.",
+      "• iLogo Indonesia (Zebra partner)\n• Prieds\n• BarTender\n• Loftware"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Input RO",
+      "Data Entry Standardization",
+      "Menstandarkan format input RO dan memastikan data pendukung tersedia sebelum proses input.",
+      "Mempercepat input data dan mengurangi potensi koreksi berulang.",
+      "• Mekari Officeless\n• UiPath\n• Power Automate\n• Automation Anywhere"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Storyboard",
+      "Standardized Creative Brief",
+      "Menggunakan template storyboard untuk pemilihan foto/produk, pengecekan kuantitas, dan penyampaian brief kepada graphic designer.",
+      "Memperjelas kebutuhan desain dan mengurangi komunikasi bolak-balik.",
+      "• Canva Enterprise\n• Figma\n• Adobe Creative Cloud\n• Miro"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "VM Calendar",
+      "Standardized Calendar Update",
+      "Menggunakan format kalender VM terpusat dengan format pembaruan yang seragam.",
+      "Mempermudah pembaruan dan monitoring jadwal VM.",
+      "• Mekari Officeless\n• Jubelio (operational calendar integration)\n• Asana\n• Wrike"
+    ],
+    [
+      "POMELO",
+      "VM",
+      "Installation Window Display",
+      "Installation Checklist",
+      "Menggunakan checklist instalasi dan standar dokumentasi untuk memastikan kesiapan serta kelengkapan proses instalasi.",
+      "Mengurangi pengecekan berulang dan meningkatkan konsistensi pelaksanaan.",
+      "• Prieds Smart Retail\n• Mekari Officeless\n• YOOBIC\n• SafetyCulture"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Mencari referensi ide konten",
+      "AI-assisted brainstorming",
+      "Menggunakan AI untuk menghasilkan alternatif ide, storyline, dan referensi konsep berdasarkan objective campaign, target audiens, serta product highlight.",
+      "Mengurangi waktu brainstorming awal.",
+      "• NoLimit (tren & percakapan digital)\n• AnyMind\n• Adobe Firefly\n• ChatGPT Enterprise"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Membuat content plan IG & TikTok",
+      "Standardisasi dan AI",
+      "Menggunakan template content plan dan AI untuk membuat draft storyline, objective, wording, serta editing brief berdasarkan brief campaign. Finalisasi tetap dilakukan PIC.",
+      "Mengurangi pekerjaan penyusunan draft berulang.",
+      "• AnyMind\n• SociaBuzz\n• Mekari Officeless\n• Planable\n• Adobe Workfront"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Menjalankan shooting internal",
+      "Standardisasi",
+      "Membuat shot list dan run-of-show tertulis serta pre-styling outfit per look sebelum hari shooting.",
+      "Mengurangi waktu setup dan improvisasi saat shoot.",
+      "• Mekari Officeless (shooting checklist)\n• Frame.io\n• Canva Enterprise\n• StudioBinder"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Mengumpulkan data IG dan TikTok",
+      "Otomasi dan Dashboard",
+      "Menggunakan export native IG/TikTok Insights dan Google Sheet/Looker Studio dengan template yang tinggal paste data mentah. Dashboard ter-update otomatis, tidak lagi screenshot per konten dan copy-paste ke report.",
+      "Mengurangi pekerjaan manual berulang dan risiko salah input data.",
+      "• NoLimit Dashboard\n• AnyMind\n• Sprout Social\n• Emplifi\n• Funnel.io"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Membuat laporan weekly disertai learnings & plans",
+      "Standardisasi dan Dashboard",
+      "Menggunakan template report baku yang terhubung ke dashboard, sehingga angka terisi otomatis dan PIC hanya mengisi learnings & plans.",
+      "Penyusunan laporan lebih cepat dan format konsisten tiap minggu.",
+      "• NoLimit Dashboard\n• Power BI\n• Tableau\n• Domo"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Analisa data laporan dan berikan highlight key insight & recommendations",
+      "AI-assisted analysis",
+      "Menggunakan AI untuk membuat draft key insight dan rekomendasi dari data mingguan. Validasi dan finalisasi tetap dilakukan PIC.",
+      "Mempercepat analisis awal tanpa mengurangi kontrol kualitas.",
+      "• ChatGPT Enterprise\n• Microsoft Copilot\n• NoLimit (social insight)\n• ThoughtSpot"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Mengumpulkan data relevan untuk laporan bulanan terkait social media, KOL, dan brand collaboration",
+      "Dashboard dan standardisasi (roll-up weekly)",
+      "Monthly report disusun dari agregasi weekly report/dashboard, bukan kumpul data ulang dari nol. Data KOL dan brand collab diambil dari tracker yang sudah di-update rutin.",
+      "Mengurangi pengumpulan data berulang dan menjaga konsistensi angka weekly vs monthly.",
+      "• AnyMind (AnyTag)\n• Partipost\n• SociaBuzz\n• KOL.ID\n• CreatorIQ"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Tambahkan insight dan strategy dalam laporan terkait",
+      "AI dan standardisasi",
+      "Menggunakan AI untuk draft insight dan strategi dengan template baku (temuan, penyebab, rekomendasi). Finalisasi strategi oleh PIC.",
+      "Mengurangi waktu penyusunan draft, PIC fokus pada keputusan strategis.",
+      "• ChatGPT Enterprise\n• Microsoft Copilot\n• Mekari Airene (cek kesesuaian use case)\n• Writer.com"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Self-check untuk tone, typo, dan variasi kata",
+      "AI-assisted proofreading",
+      "Memanfaatkan AI untuk memeriksa typo, konsistensi tone, pengulangan kata, dan variasi kalimat pada romance copy.",
+      "Mempercepat proofreading dan menjaga konsistensi konten.",
+      "• Grammarly Business\n• Writer.com\n• ChatGPT Enterprise\n• Microsoft Copilot"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Membuat marketing plan untuk program atau event",
+      "AI-assisted planning",
+      "Memanfaatkan AI untuk menyusun draft timeline, checklist kebutuhan aktivitas, dan daftar persiapan berdasarkan brief program yang telah ditentukan.",
+      "Mempercepat penyusunan rencana awal dan mengurangi pekerjaan administratif berulang.",
+      "• Mekari Officeless\n• AnyMind\n• Asana\n• Adobe Workfront"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Penyusunan Weekly Report",
+      "Otomatisasi rekap data dan pemanfaatan AI",
+      "Mengotomatisasi penggabungan data menggunakan Power Query serta memanfaatkan AI untuk menyusun ringkasan progress, kendala, dan tindak lanjut berdasarkan data yang telah direkap.",
+      "Mengurangi rekap manual dan mempercepat penyusunan narasi laporan mingguan.",
+      "• NoLimit Dashboard\n• Power BI\n• Funnel.io\n• Supermetrics"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Discover ideas from freepik, pinterest, behance, etc or template from principal if any",
+      "AI-assisted brainstorming",
+      "Menggunakan AI untuk menghasilkan ide konsep desain, gaya visual, dan alternatif layout berdasarkan brief campaign serta lima pilar Pomelo. Ide yang dihasilkan kemudian dievaluasi dan dikembangkan oleh designer sebelum dieksekusi.",
+      "Mempercepat proses pencarian ide, memperluas alternatif konsep, dan mengurangi waktu brainstorming manual.",
+      "• Canva Enterprise\n• Adobe Firefly\n• Figma\n• NoLimit (tren percakapan)\n• Adobe Stock"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Persiapan weekly huddle",
+      "Dashboard & standarisasi template",
+      "Sheet “Weekly Huddle” di dashboard otomatis menarik data minggu berjalan vs minggu lalu, tinggal dibuka dan dipresentasikan",
+      "Tidak perlu menyusun ulang bahan tiap minggu",
+      "• NoLimit Dashboard\n• Power BI\n• Tableau\n• Domo"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Update Excel performance report mingguan",
+      "Input terstandar + formula otomatis",
+      "Data mentah per channel (Meta, TikTok, Google) ditempel ke 1 sheet input, lalu semua tabel, perbandingan WoW, dan grafik terhitung otomatis",
+      "Mengurangi copy-paste manual dan risiko salah hitung",
+      "• Power BI\n• NoLimit Dashboard\n• Funnel.io\n• Supermetrics\n• Improvado"
+    ],
+    [
+      "POMELO",
+      "MKT",
+      "Monthly report Excel (vs bulan sebelumnya)",
+      "Template monthly otomatis",
+      "Sheet “Monthly Summary” menghitung MoM (spend, ROAS, CPA, revenue) langsung dari data mingguan, termasuk campaign baru jalan ±1 minggu",
+      "Tidak perlu membuat ulang perbandingan tiap bulan",
+      "• Power BI\n• NoLimit Dashboard\n• Domo\n• Tableau"
+    ],
+    [
+      "POMELO",
+      "MD",
+      "Report & action Stock SOH KCG System VS MP Platform",
+      "Otomasi (Excel dashboard)",
+      "Membuat template Excel dengan dashboard. Tim paste hasil export KCG, Shopee, TikTok, dan Zalora ke sheet Input. Perbandingan SOH, status per SKU (Match / Oversell / Understock / Tidak ada di MP), dan prioritas dihitung otomatis. Tim MD memilih action lewat dropdown.",
+      "Tidak ada lagi pencocokan stok manual per SKU. Format report seragam di 3 marketplace. Fokus hanya ke SKU yang selisih. Risiko oversell lebih cepat terlihat.",
+      "• Jubelio\n• Ginee\n• Sirclo\n• BigSeller\n• HashMicro ERP"
+    ],
+    [
+      "POMELO",
+      "MD",
+      "Grouping (console, retur, ro sore)",
+      "AI Merchandising",
+      "Mengotomatisasi proses grouping data console, retur, dan RO sore menggunakan AI berdasarkan kategori dan aturan yang ditentukan, sehingga proses klasifikasi dan rekapitulasi dapat dilakukan lebih cepat dengan mengurangi pengelompokan manual.",
+      "Mengurangi waktu proses grouping, meminimalkan kesalahan klasifikasi, meningkatkan konsistensi data, dan mempercepat penyelesaian pekerjaan rutin.",
+      "• Mekari Officeless (workflow/API)\n• UiPath\n• Automation Anywhere\n• Alteryx"
+    ],
+    [
+      "POMELO",
+      "MD",
+      "Internal Sell-thru meeting",
+      "Dashboard",
+      "Dashboard sell-thru dengan agenda artikel bermasalah saja dan action tracker langsung di dashboard. Target durasi meeting 120 menit jadi 60 menit",
+      "Meeting lebih singkat, action list tidak perlu dikompilasi ulang",
+      "• NoLimit Dashboard\n• Power BI\n• Tableau\n• Domo"
+    ],
+    [
+      "POMELO",
+      "RAM",
+      "Membuat Visit Report",
+      "Digitalisasi",
+      "Store visit checklist seperti di Retail Pulse, jadi tidak perlu tulis atau ketik laporan manual. Report otomatis terbentuk setelah checklist diisi.",
+      "Tidak ada pekerjaan dua kali, laporan real-time, mudah ditrack",
+      "• Prieds Smart Retail\n• Mekari Officeless\n• SafetyCulture\n• YOOBIC"
+    ],
+    [
+      "POMELO",
+      "RAM",
+      "Checking daily task per store",
+      "Digitalisasi dan otomasi",
+      "Daily task jadi checklist digital dengan foto dan deadline. Follow up hanya untuk task yang belum selesai (alert otomatis).",
+      "Tidak perlu cek satu-satu, follow up lebih tepat sasaran",
+      "• Prieds Smart Retail\n• Mekari Officeless\n• Jubelio\n• YOOBIC\n• Zipline"
+    ],
+    [
+      "POMELO",
+      "RAM",
+      "Competitor checking",
+      "Digitalisasi",
+      " Checklist seperti di Retail Pulse, jadi tidak perlu tulis atau ketik laporan manual. Report otomatis terbentuk setelah checklist diisi.",
+      "Tidak ada pekerjaan dua kali, laporan real-time, mudah ditrack",
+      "• Prieds Smart Retail\n• Mekari Officeless\n• SafetyCulture\n• YOOBIC"
+    ],
+    [
+      "POMELO",
+      "RAM",
+      "Propose & Upload Target Sales per store",
+      "Dashboard",
+      "Dashboard target sales yang menarik data sales historis otomatis, menghitung target usulan per store, dan mengirimnya untuk approval sampai target ter-upload ke KCG System, tanpa excel dan email manual.",
+      "Tidak perlu tarik data dan olah excel manual, tidak ada email bolak-balik untuk target sementara dan final, risiko salah input atau salah versi berkurang, status approval bisa dipantau real-time.",
+      "• Microsoft Power BI (+ Power Automate untuk alur approval)\n• Tableau\n• Looker Studio"
+    ],
+    [
+      "FAT",
+      "FINANCE",
+      "Rekonsiliasi Penjualan EDC (BCA, Mandiri, BRI, BNI)",
+      "Automated Reconciliation – Matchmade",
+      "Mengotomatisasi pencocokan transaksi penjualan EDC dengan mutasi bank untuk mengurangi proses rekonsiliasi manual.",
+      "• Mempercepat rekonsiliasi harian.\n• Mengurangi pencocokan manual.\n• Mempermudah identifikasi selisih transaksi.",
+      "• Match Made (Matchmade.io)\n• BlackLine\n• Trintech Cadency"
+    ],
+    [
+      "FAT",
+      "FINANCE",
+      "Rekonsiliasi Penjualan Cash Store",
+      "Automated Reconciliation – Matchmade",
+      "Mengotomatisasi pencocokan transaksi penjualan cash store dengan data penerimaan dana.",
+      "• Mengurangi pengecekan manual.\n• Mempercepat proses rekonsiliasi.\n• Meningkatkan akurasi transaksi.",
+      "• Match Made (Matchmade.io)\n• BlackLine\n• Trintech Cadency"
+    ],
+    [
+      "FAT",
+      "FINANCE",
+      "Rekonsiliasi Voucher & Paylater",
+      "Automated Reconciliation – Matchmade",
+      "Mengotomatisasi pencocokan transaksi voucher dan paylater dengan data penerimaan dana.",
+      "• Mempercepat pencocokan transaksi.\n• Mengurangi pekerjaan manual.\n• Mempermudah identifikasi selisih.",
+      "• Match Made (Matchmade.io)\n• BlackLine\n• Trintech Cadency"
+    ],
+    [
+      "FAT",
+      "FINANCE",
+      "Update Mutasi Bank di Excel",
+      "Dashboard/Report",
+      "Mengotomatisasi pelaporan outstanding cash store melalui dashboard terintegrasi.",
+      "• Mengurangi input manual.\n• Mempercepat pembaruan buku bank.\n• Mengurangi risiko kesalahan input.",
+      "• Match Made (Matchmade.io)\n• Power BI\n• Microsoft Power Query / Power Automate\n• Mekari Jurnal"
+    ],
+    [
+      "FAT",
+      "FINANCE",
+      "Reporting Outstanding Penjualan Cash Store",
+      "Automated Reporting & Dashboard",
+      "Mengotomatisasi pembuatan laporan outstanding penjualan cash store melalui dashboard terintegrasi.",
+      "• Menghilangkan rekap manual.\n• Mempercepat penyajian laporan.\n• Mempermudah monitoring outstanding.",
+      "• Match Made (Matchmade.io)\n• Power BI\n• Domo\n• Tableau"
+    ]
+  ],
+  "s": [
+    "A real-time dashboard to track contracts from draft to expiry, outstanding contracts, approval progress, and vendor contract data and analysis.",
+    "A real-time dashboard to track billboard (reklame) permit applications, renewals and tax payments, with automatic reminders, a document checklist and a tariff database for cost estimates.",
+    "One dashboard that combines Sales, Ads, Social Media, Live Performance and Marketing KPI data to monitor Actual vs Target.",
+    "A centralized database for KOL selection, proposal, brief, timeline, content, posting and performance.",
+    "A task workflow: the manager creates and assigns a task with a deadline, staff upload their work, then review, revision and approval follow until it is completed.",
+    "Campaigns from the KCG Proposal and Promo Requisition are mirrored into a dashboard showing campaign status, voucher usage and Actual vs Target.",
+    "Sales, order and quantity-sold data from e-commerce platforms is uploaded to a dashboard and compared with KCG data.",
+    "An automatic calendar that mirrors Campaign, KOL, Staff Task, E-commerce and Reporting, with PIC, deadline, status and progress.",
+    "Marketing data is consolidated automatically from the dashboard to help prepare weekly and monthly reports.",
+    "Historical performance, campaign results, KOL performance and e-commerce data become the basis for planning Ads, Live, Campaign and Brand Collaboration.",
+    "Review how effective Request Article is before building a monitoring dashboard.",
+    "Review how effective the Leaderbook SharePoint is, so it becomes a measurable tool for operational monitoring and follow-up.",
+    "Replace the manual replenishment checklist with a mobile process using barcode scanning and automatic task assignment.",
+    "Review how effective the Grooming Checklist is, and implement Retail Pulse.",
+    "Review how the Try On Customer report is used for performance evaluation before building a dashboard.",
+    "Automate receiving and sending of goods at stores using RFID.",
+    "Automate stock opname using RFID.",
+    "Customers give feedback directly via QR code or a digital link, and a dashboard monitors feedback and follow-up of complaints.",
+    "Plan with standardized templates, an integrated database and AI help for preparing the launch pack.",
+    "Connect the display plan, photo/video reporting, revisions, approval and evaluation through templates and a digital workflow.",
+    "A digital store-visit checklist records findings, display evaluation and follow-up for each store.",
+    "Prepare the weekly bulletin from a standardized template, using product performance data as reference.",
+    "Standardize reviews with checklists, guidelines and visual references to validate the team's work.",
+    "A moodboard template plus checklists for distributing and packing props, to prepare window displays.",
+    "Color plotting and RH product selection are standardized in one central template; RH plotting includes face-out photo input in the same flow.",
+    "A standard store-visit checklist and a digital report template, so check results are recorded and summarized straight away.",
+    "Merge related agendas, set the agenda and materials before the meeting, and record decisions and action plans in one place.",
+    "A standard Weekly Bulletin template, an optimized revision format, and PPT templates for competitor analysis and color plotting per store.",
+    "A briefing template (photo, product name, category, USP, cutting, looks, collection theme) for Marketing needs.",
+    "A uniform format for collecting photos/videos, a completeness checklist and a revision-feedback recap in one tracker.",
+    "A standard format for recording and reporting best-seller face-outs, so updates take fewer steps.",
+    "Checklists for preparation, product loan/return, catalogue result checks and sending the walkthrough report.",
+    "Standardize Elog approval, revision, Fliphtml conversion, PDF distribution and statistics reporting with a workflow checklist.",
+    "A standard format for collecting and archiving shipment photos, so documentation is easy to check and find.",
+    "Review the display workflow to find further opportunities to simplify it.",
+    "Standardize the price-list template and label distribution, so preparation and distribution are simpler.",
+    "A standard RO input format, and making sure supporting data is ready before input.",
+    "A storyboard template for choosing photos/products, checking quantities and briefing the graphic designer.",
+    "One central VM calendar with a uniform update format.",
+    "An installation checklist and documentation standard to confirm installation is ready and complete.",
+    "AI generates alternative content ideas, storylines and concept references from the campaign objective, target audience and product highlights.",
+    "A content-plan template plus AI drafts the storyline, objective, wording and editing brief from the campaign brief; the PIC still finalizes.",
+    "A written shot list and run-of-show, plus pre-styled outfits per look, prepared before shooting day.",
+    "Paste raw IG/TikTok insight exports into a ready template (Google Sheet / Looker Studio); the dashboard updates automatically, with no screenshots or copy-paste per content.",
+    "A standard report template linked to the dashboard fills in the numbers automatically; the PIC only adds learnings and plans.",
+    "AI drafts key insights and recommendations from the weekly data; the PIC validates and finalizes.",
+    "The monthly report is built from the weekly reports/dashboard instead of collecting data from scratch; KOL and brand-collab data come from regularly updated trackers.",
+    "AI drafts insights and strategy using a standard template (findings, causes, recommendations); the PIC finalizes the strategy.",
+    "AI checks romance copy for typos, tone consistency, repeated words and sentence variety.",
+    "AI drafts the timeline, activity requirements checklist and preparation list from the agreed program brief.",
+    "Power Query merges the data automatically, and AI drafts a summary of progress, obstacles and follow-ups from the recapped data.",
+    "AI generates design concepts, visual styles and layout alternatives from the campaign brief and the five Pomelo pillars; designers then evaluate and develop them.",
+    "The “Weekly Huddle” sheet in the dashboard pulls this week vs last week automatically, ready to open and present.",
+    "Raw data per channel (Meta, TikTok, Google) is pasted into one input sheet, and all tables, week-on-week comparisons and charts calculate automatically.",
+    "The “Monthly Summary” sheet calculates month-on-month spend, ROAS, CPA and revenue straight from the weekly data, including campaigns that ran about one week.",
+    "An Excel template with a dashboard: the team pastes exports from KCG, Shopee, TikTok and Zalora, and the SOH comparison, per-SKU status (Match / Oversell / Understock / Not in MP) and priorities are calculated.",
+    "AI automatically groups console, return and afternoon RO data using defined categories and rules, so classification and recap are faster.",
+    "A sell-thru dashboard with only problem articles on the agenda and an action tracker inside it; meeting time target goes from 120 to 60 minutes.",
+    "A store-visit checklist like Retail Pulse; the report is created automatically once the checklist is filled in, with no manual writing.",
+    "Daily tasks become a digital checklist with photo and deadline; follow-up is only for unfinished tasks, using automatic alerts.",
+    "A competitor-checking checklist like Retail Pulse; the report is created automatically once the checklist is filled in, with no manual writing.",
+    "A target-sales dashboard that pulls historical sales automatically, calculates proposed targets per store and routes them for approval until uploaded to KCG System, without manual Excel and email.",
+    "Automatically match EDC sales transactions with bank mutations to reduce manual reconciliation.",
+    "Automatically match store cash sales transactions with fund-receipt data.",
+    "Automatically match voucher and paylater transactions with fund-receipt data.",
+    "Automate outstanding cash-store reporting through an integrated dashboard.",
+    "Automate creation of the outstanding cash-store sales report through an integrated dashboard."
+  ]
+}
